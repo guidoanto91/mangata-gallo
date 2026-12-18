@@ -1,0 +1,308 @@
+body {
+    background-color: #f7eeee;
+    font-family: "Baskerville", "Libre Baskerville", Georgia, serif;
+    font-weight: 500;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 4rem;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 500;
+    color: #ffffff;
+    font-size: 1.75rem;
+    font-weight: bold;
+    text-shadow: 0 0.08rem 0.18rem rgba(0, 0, 0, 0.55);
+}
+
+header > img {
+    width: 100%;
+    max-width: 75rem;
+    height: auto;
+    display: block;
+    margin: auto auto auto auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+nav {
+    border-radius: 0.5rem;
+    background-color: #000000;
+}
+
+nav li {
+    flex: 1;
+    min-width  : 9rem;
+}
+
+nav a {
+
+    text-decoration: none;
+    color: #fefefe;
+    font-weight: bold;
+    text-align: center;
+    
+    display: block;
+
+    padding: 1rem;
+    line-height: 2rem;
+
+}
+
+nav a:hover {
+    background-color: #eadcdc;
+    color: #030303;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+article {
+    flex: 1 1 18rem;
+    min-width: 0;
+    padding: 1rem;
+
+    background-color: #f3e7e7;
+    border: 0.05rem solid #eadcdc;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.2rem 0.5rem rgba(0, 0, 0, 0.05);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+footer div:first-child {
+    text-align: left;
+}
+
+footer div:last-child {
+    text-align: right;
+}
+
+footer > div > img{
+    width: 60%;
+    max-width: 10rem;
+    height: auto;
+    display: block;
+    margin: 0;
+}
+
+.owner-photo > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.store-photo > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.featured-products,
+.owner-photo,
+.store-photo {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    border-radius: 1rem;
+}
+
+.featured-products img {
+    position: absolute;
+    top: 0;
+    left: 0;
+  
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    opacity: 0;
+    animation: slideshow 9s infinite;
+}
+
+.featured-products img:nth-child(1) {
+    animation-delay: 0s;
+}
+.featured-products img:nth-child(2) {
+    animation-delay: 3s;
+}
+.featured-products img:nth-child(3) {
+    animation-delay: 6s;
+}
+
+@keyframes slideshow {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    30% { opacity: 1; }
+    40% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+article h2 {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+article ul {
+    padding-left: 1.2rem;
+}
+
+article li {
+    margin-bottom: 1rem;
+    line-height: 1.5rem;
+}
+
+article p {
+    line-height: 1.5rem;
+}
+
+.club-special {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.12)),
+    url('Mangata_Gallo_Logos/club-special.png');
+    background-size: 100% auto;
+    background-position: center 55%;
+    background-repeat: no-repeat;
+
+    color: #000000;
+}
+
+.club-special h1 {
+    color: #000000;
+    text-shadow: 0 0.08rem 0.15rem rgba(255, 255, 255, 0.45);
+    font-family: "Baskerville", "Libre Baskerville", Georgia, serif;
+    font-weight: 500;
+}
+
+.club-special p {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 0 0.08rem 0.18rem rgba(0, 0, 0, 0.55);
+}
+
+.map {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 1rem;
+    margin-top: 1.5rem;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+@media (max-width: 40rem) {
+
+    .club-special {
+        background-size: cover;
+        background-position: center;
+        padding: 1.5rem 1rem;
+    }
+
+    .club-special h1 {
+        font-size: 2.3rem;
+        line-height: 1.1;
+        margin-top: 0.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .club-special p {
+        font-size: 1rem;
+        line-height: 1.4;
+        font-weight: 600;
+    }
+}
+
+@media (max-width: 40rem) {
+    body {
+        margin-left: 2%;
+        margin-right: 2%;
+    }
+
+    header > img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 40rem) {
+    footer > div > img {
+        width: 50%;
+    }
+}
+
+@media (max-width: 40rem) {
+
+    nav li {
+        flex: 1 1 40%;
+    }
+
+    .club-special h1 {
+        font-size: 2rem;
+        line-height: 1.1;
+    }
+
+    .club-special p {
+        font-size: 0.95rem;
+        line-height: 1.35;
+    }
+}
+
+@media (max-width: 40rem) {
+
+    nav ul {
+        position: relative;
+    }
+
+    nav ul::after {
+        content: "";
+        position: absolute;
+        left: 0%;
+        right: 0%;
+        top: 50%;
+        height: 0.05rem;
+        background-color: rgba(255, 255, 255, 0.5);
+        border-radius: 1rem;
+    }
+
+    nav ul::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 0.05rem;
+        background-color: rgba(255, 255, 255, 0.30);
+        border-radius: 1rem;
+    }
+}
